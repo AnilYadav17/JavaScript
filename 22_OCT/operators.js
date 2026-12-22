@@ -183,3 +183,6 @@ let c = function (a, b) {
     return a + b
 }
 console.log(c(10, 20))
+
+// In case of  Function Epression hoisting is not supported.
+

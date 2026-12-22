@@ -152,3 +152,7 @@ hello("Anil");  // hello Anil
 let r = hello("Anil");
 console.log(r); // undefined (functions without a return statement return undefined)
 ```
+
+
+
+> Difference btw Functional Declaration and Functional Expression
